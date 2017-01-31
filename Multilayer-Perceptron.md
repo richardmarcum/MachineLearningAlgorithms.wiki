@@ -1,0 +1,1 @@
+This page will detail the multilayer perceptron as well as provide links to other sources to provide even more detail about the MLP algorithm.
